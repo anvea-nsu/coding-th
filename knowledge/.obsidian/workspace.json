@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "608841b8130a2168",
+    "type": "split",
+    "children": [
+      {
+        "id": "2c95a889e19f804b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fb4e02ad729fc077",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Пятиминутки/Пятиминутка 1.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Пятиминутка 1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0355c6882bc469fb",
+    "type": "split",
+    "children": [
+      {
+        "id": "be355ddf41fc194a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f65426084b6113a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "22c7674d32bdca94",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8052af0eb697d3c4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 257.00271224975586
+  },
+  "right": {
+    "id": "c4ac991377d99259",
+    "type": "split",
+    "children": [
+      {
+        "id": "ab5464e4606e25ee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "879165dcd87cf76f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Подготовка к контрольной работе.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Подготовка к контрольной работе"
+            }
+          },
+          {
+            "id": "9cca7e2a00aeefb9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Логарифмическое отношение правдоподобия.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Логарифмическое отношение правдоподобия"
+            }
+          },
+          {
+            "id": "33929b2eeb180e0b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "eb2132a4c03bf738",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "66878dc9cfb8c5b5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "fb4e02ad729fc077",
+  "lastOpenFiles": [
+    "Пятиминутки/Пятиминутка 2.md",
+    "Пятиминутки/Пятиминутка 3.md",
+    "Пятиминутки/Пятиминутка 4.md",
+    "Пятиминутки/Пятиминутка 6.md",
+    "Пятиминутки/Пятиминутка 5.md",
+    "Пятиминутки/Пятиминутка 7.md",
+    "Пятиминутки/Пятиминутка 8.md",
+    "Пятиминутки/Пятиминутка 9.md",
+    "Алгоритм 1'.md",
+    "Подготовка к контрольной работе.md",
+    "Теорема Шеннона.md",
+    "Идеал кольца.md",
+    "Аниме Насколько тяжёлые гантели ты сможешь поднять?.md",
+    "tasks_variant_1.md",
+    "tasks_variant_2.md",
+    "Вероятность ошибки декодирования.md",
+    "Теорема Крафта.md",
+    "Разделимый код.md",
+    "Теорема Хаффмана.md",
+    "Префиксный код.md",
+    "Декодирование двоичных кодов БЧХ.md",
+    "Экспандер.md",
+    "Алгоритм исправления стираний через СЛАУ.md",
+    "Алгоритм peeling.md",
+    "Полином-локатор для двукратных ошибок.md",
+    "Теорема Боуза о конструктивном расстоянии.md",
+    "Границы",
+    "Коды",
+    "Пятиминутки",
+    "Templates"
+  ]
+}
